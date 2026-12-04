@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796347241691,
+  "updatedAt": 1796347245900,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2040,7 +2040,7 @@
       {
         "id": "17bffb55-22f2-4419-acb8-cc76b3eb5f2f",
         "name": "Anatomi",
-        "midterm": "",
+        "midterm": "75",
         "final": ""
       },
       {
@@ -2062,6 +2062,6 @@
         "final": ""
       }
     ],
-    "updatedAt": 1796347240786
+    "updatedAt": 1796347244994
   }
 }
