@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796347251193,
+  "updatedAt": 1796347252983,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2058,10 +2058,10 @@
       {
         "id": "4218f250-5a32-4dee-9f6d-248e1d53dbff",
         "name": "Sosyoloji",
-        "midterm": "",
+        "midterm": "75",
         "final": ""
       }
     ],
-    "updatedAt": 1796347250288
+    "updatedAt": 1796347252079
   }
 }
