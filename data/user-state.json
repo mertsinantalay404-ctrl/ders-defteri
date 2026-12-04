@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796347247898,
+  "updatedAt": 1796347251193,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2052,7 +2052,7 @@
       {
         "id": "4c7bd391-094e-4df3-b07e-4e8efe00fb74",
         "name": "Fizyoloji",
-        "midterm": "",
+        "midterm": "52",
         "final": ""
       },
       {
@@ -2062,6 +2062,6 @@
         "final": ""
       }
     ],
-    "updatedAt": 1796347246993
+    "updatedAt": 1796347250288
   }
 }
