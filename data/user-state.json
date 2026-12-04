@@ -1,119 +1,547 @@
 {
-  "updatedAt": 1794859602657,
+  "updatedAt": 1796346984024,
   "dayNotes": {
     "2026-10-23": {
-      "text": "",
+      "date": "2026-10-23",
+      "text": null,
       "updatedAt": 1793468887272
     },
     "2026-10-29": {
-      "text": "",
+      "date": "2026-10-29",
+      "text": null,
       "updatedAt": 1794355156052
     },
     "2026-10-30": {
+      "date": "2026-10-30",
       "text": "Pull Day\n\nPull Down 3x8 55-60-60\nSeated Cable Row 3x10 48-48-48\nT-bar row 3x8/10 30-30-30\nDeadlift 3xRIR 60-80-80\nDumbell Curl 3xRIR 12.5-10-10\nHammer Curl 3xRIR 12.5-12.5-12.5\nZ-Bar Curl 3xRIR 15-15-15",
       "updatedAt": 1794534779199
     },
     "2026-10-31": {
+      "date": "2026-10-31",
       "text": "Push day shoulder start\n\nIncline Shoulder press 3x8 20-22.5-22.5\nCable Lateral Raise 3x8 10-10-10\nSeated Front raise 3x8/10 10-10-10\nDumbell Letaral Raise 3x8/10 10-10-10\nReverse Fly 2x8 \nBench Press 3xRIR 60-70-70\nInchlıne Dumbell Press 3x6 25-25-25\nCable Fly 3x8/10\nTriceps pushdown 3xRIR\nDips 3xRIR",
       "updatedAt": 1794484086053
     },
     "2026-11-01": {
+      "date": "2026-11-01",
       "text": "Rest Day\n",
       "updatedAt": 1794356043628
     },
     "2026-11-02": {
+      "date": "2026-11-02",
       "text": "Pull Day\n\nPull down 3x7-9 55/55/60\nCable row 3x7-10 50/50/50\nDeadlift 2x8 60/60\nSeated row 2xRIR 25/35\nT bar row 3x9/9/ 30/30/40\nBiceps Curl 3xRIR 12.5/12.5/12.5\nHammer Curl 3xRIR 15/15/15\nCable Curl 3x 30/30/40 Drop set\n30dl kosu ",
       "updatedAt": 1794534773040
     },
     "2026-11-03": {
+      "date": "2026-11-03",
       "text": "Push Day Chest Start\n\nBench press 3x7/3/3 60/70/70\nIncline bench press 3x8/5/4 50/60/60\nCable fly 3xRIR \nShoulder press 3x6-7 22.5/22.5/22.5\nCable lateral raise 3xRIR\nDumbell Lateral Raise 3xRIR 10/10/10\nSeated Dumbell Front Raise 2xRIR 10/10/10\nReverse Fly 3xRIR 40/40/40\nDips 3xRIR \nSingle arm pushdown 3x\n30dk koşu",
       "updatedAt": 1794356145212
     },
     "2026-11-04": {
+      "date": "2026-11-04",
       "text": "Leg Day\n\nLeg extansion 4xRIR 60\nSquad 3xRIR 60/60/80\n",
       "updatedAt": 1794356128289
     },
     "2026-11-05": {
+      "date": "2026-11-05",
       "text": "Rest Day",
       "updatedAt": 1794356129381
     },
     "2026-11-06": {
+      "date": "2026-11-06",
       "text": "Rest Day",
       "updatedAt": 1794767002556
     },
     "2026-11-07": {
+      "date": "2026-11-07",
       "text": "Pull day\nBarfiks Mix  3x 10/7/6\nPull Down 3x 10/10/10 60/60/60\nCable Row3x8 60/60/60\nSupinated Lat Pulldown 3xRIR 50/50/50\nT-bar Row 4x7-8 40/40i/40\nDumbell Curl ",
       "updatedAt": 1794534763033
     },
     "2026-11-08": {
+      "date": "2026-11-08",
       "text": "Rest Day",
       "updatedAt": 1794356035515
     },
     "2026-11-09": {
+      "date": "2026-11-09",
       "text": "Push Day Chest \nBench Press 3XRIR 70/70/70\nInclıne Dumbell Press 3x6-7 25/25/25\nCable Fly 3xRIR \nDumbell Fly 2xRIR 12.5/12.5\nCable Letarel Raise 3xRIR\nSeated Dumbell Shoulder Press 3x7-5 22.5/25/25\nLetarel Raise Front Raise Mix 3xRIR 10/10/10\nCable T-bar Pushdown 3xRIR 40/40/40\nSingle Arm Pushdown 3xRIR \nCrunch Leg Raise mix 2xRIR \n30 min Inclıne 9 Speed 4.5",
       "updatedAt": 1794484080705
     },
     "2026-11-10": {
+      "date": "2026-11-10",
       "text": "Rest Day",
       "updatedAt": 1794484068820
     },
     "2026-11-11": {
+      "date": "2026-11-11",
       "text": "Leg Day\nLeg Extantion 4xRIR \nLex Curl 4xRIR \nSquad 3x 60/70/70\nCalf Raise 3xRIR",
       "updatedAt": 1794659993562
     },
     "2026-11-12": {
+      "date": "2026-11-12",
       "text": "Pull Day\nBarfkiks mix 3xRIR\nPull Down SP 3x8 50/50/50\nPull Down 3x8 60/60/60\nCable Seated Row 4x8 50/50/50\nDeadlift 2x3-5 60/100/100\nSeated Row 2x6 30/30\nDumbell Curl 3xRIR 12.5/12.5/12.5\nHammer Curl 2xRIR 10/10/10\nBarbell Curl 2xRIR 15/15\n",
       "updatedAt": 1794768299332
     },
     "2026-11-13": {
+      "date": "2026-11-13",
       "text": "Push Day Chest\nInclıne Bench Press 3x8-5-15 60/80/50\nInclıne Dumbell Press 3x6 25/25/25\nCable Fly 4xRIR \nInclıne Shoulder Press 3x7 20/22.5/22.5\nCable Letarel Raise 3xRIR \nDumbell Front Raise 2xRIR 10/10/10\n",
       "updatedAt": 1794859090181
     },
     "2026-11-14": {
+      "date": "2026-11-14",
       "text": "Rest Day",
       "updatedAt": 1794768260689
     },
     "2026-11-15": {
+      "date": "2026-11-15",
       "text": "Rest Day",
       "updatedAt": 1794768261347
     },
     "2026-11-16": {
+      "date": "2026-11-16",
       "text": "Pull Day\nBarfiks \nPull Down 3x8-10 50/60/50\nSeated Cable Row 3xRIR 48/48/48\nPul Down sp 2xRIR 40/40\nSeated Dumbell Curl 12.5/12.5/12.5\nHammer Curl 15/15/15\nCable Curl 3xRIR 40/40/40",
-      "updatedAt": 1794859601753
+      "updatedAt": 1795478804018
     },
     "2026-11-17": {
-      "text": "",
-      "updatedAt": 1794859383855
+      "date": "2026-11-17",
+      "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Reverse Barbell Curl",
+      "updatedAt": 1795490729667
     },
     "2026-11-20": {
-      "text": "",
+      "date": "2026-11-20",
+      "text": null,
       "updatedAt": 1794356385889
     },
     "2026-11-21": {
-      "text": "",
+      "date": "2026-11-21",
+      "text": null,
       "updatedAt": 1794356395328
     },
     "2026-11-22": {
+      "date": "2026-11-22",
       "text": "Rest Day",
       "updatedAt": 1794356049418
     },
     "2026-11-23": {
-      "text": "",
-      "updatedAt": 1794859384539
+      "date": "2026-11-23",
+      "text": "Rest Day",
+      "updatedAt": 1795478813319
+    },
+    "2026-11-24": {
+      "date": "2026-11-24",
+      "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Reverse Barbell Curl",
+      "updatedAt": 1795511380019
+    },
+    "2026-11-25": {
+      "date": "2026-11-25",
+      "text": "Push Day Chest\n1. Incline Bench Press\n2. Bench Press\n3. Pec Deck Fly\n4. Dumbbell Shoulder Press\n5. Cable Lateral Raise\n6. Front Raise\n7. Triceps Pushdown\n8. Single Arm Pushdown",
+      "updatedAt": 1796114780350
+    },
+    "2026-11-26": {
+      "date": "2026-11-26",
+      "text": "Cardio 10 dk\nABS\nLeg Day\n1. Leg Curl\n2. Leg Extension\n3. Squat\n4. Calf Raise",
+      "updatedAt": 1795723547561
+    },
+    "2026-11-27": {
+      "date": "2026-11-27",
+      "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
+      "updatedAt": 1795800788844
+    },
+    "2026-11-28": {
+      "date": "2026-11-28",
+      "text": "Push Day Chest\n1. Incline Bench Press\n2. Bench Press\n3. Pec Deck Fly\n4. Dumbbell Shoulder Press\n5. Cable Lateral Raise\n6. Front Raise\n7. Triceps Pushdown\n8. Single Arm Pushdown",
+      "updatedAt": 1795881767992
     },
     "2026-11-29": {
+      "date": "2026-11-29",
       "text": "Rest Day",
       "updatedAt": 1794356052394
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
+      "updatedAt": 1796058546686
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "text": "ABS\nCardio 30 dk\nPush Day Chest\n1. Incline Bench Press\n2. Bench Press\n3. Pec Deck Fly\n4. Dumbbell Shoulder Press\n5. Cable Lateral Raise\n6. Front Raise\n7. Triceps Pushdown\n8. Single Arm Pushdown",
+      "updatedAt": 1796119544951
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "format": 2,
+      "plan": {
+        "category": "rest",
+        "title": "Rest Day",
+        "exercises": [],
+        "extras": []
+      },
+      "note": null,
+      "session": null,
+      "text": "Rest Day",
+      "updatedAt": 1796238405788
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
+      "updatedAt": 1796313612482
     }
   },
   "courseNotes": {
     "Anatomi": {
       "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
-      "updatedAt": 1793283394947
+      "updatedAt": 1793283394947,
+      "courseName": "Anatomi",
+      "courseId": "ff8c9e76-0dda-4ddd-94d5-3c73288aa4f7"
     },
     "Matematik": {
       "text": "slayt 6 ",
-      "updatedAt": 1793832267865
+      "updatedAt": 1793832267865,
+      "courseName": "Matematik",
+      "courseId": "ef9fb19b-7ade-4adf-a4a6-33834179a846"
     }
+  },
+  "water": {
+    "2026-11-25": {
+      "date": "2026-11-25",
+      "steps": [
+        2000
+      ],
+      "updatedAt": 1795635687507
+    },
+    "2026-11-27": {
+      "date": "2026-11-27",
+      "steps": [
+        {
+          "ml": 2,
+          "at": 1795800802093
+        },
+        {
+          "ml": 2000,
+          "at": 1795800805603
+        }
+      ],
+      "updatedAt": 1795800805603
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "steps": [
+        {
+          "ml": 2000,
+          "at": 1796049329961
+        }
+      ],
+      "updatedAt": 1796049329965
+    }
+  },
+  "nutrition": {
+    "2026-11-24": {
+      "date": "2026-11-24",
+      "updatedAt": 1795543302723,
+      "kcal": 2533,
+      "carb": 319,
+      "protein": 114,
+      "fat": 89
+    },
+    "2026-11-27": {
+      "date": "2026-11-27",
+      "base": {
+        "carb": 0,
+        "protein": 0,
+        "fat": 0
+      },
+      "meals": [
+        {
+          "carb": 278.6,
+          "protein": 49,
+          "fat": 19,
+          "name": "Mantı",
+          "id": "2026-11-27-Mantı-0"
+        },
+        {
+          "carb": 172,
+          "protein": 50,
+          "fat": 33,
+          "name": "Ton Balıklı Makarna",
+          "id": "2026-11-27-Ton Balıklı Makarna-1"
+        }
+      ],
+      "carb": 450.6,
+      "protein": 99,
+      "fat": 52,
+      "kcal": 2666.4,
+      "updatedAt": 1795815170852
+    },
+    "2026-11-28": {
+      "date": "2026-11-28",
+      "base": {
+        "carb": null,
+        "protein": null,
+        "fat": null,
+        "meals": [
+          {
+            "id": "d710db55-2b70-4b63-930b-b91916213fd3",
+            "name": "Breakfast",
+            "carb": 27.6,
+            "protein": 25,
+            "fat": 27.6
+          },
+          {
+            "id": "50f22891-3e5e-4a71-ab6e-497dff08f3c7",
+            "name": "Ton Balıklı Makarna",
+            "carb": 172,
+            "protein": 50,
+            "fat": 33
+          }
+        ]
+      },
+      "carb": 199.6,
+      "protein": 75,
+      "fat": 60.6,
+      "kcal": 1643.8000000000002,
+      "updatedAt": 1795881764936
+    },
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "base": {
+        "carb": null,
+        "protein": null,
+        "fat": null,
+        "meals": [
+          {
+            "id": "66000207-26e3-4cea-a78a-51c212eb49ee",
+            "name": "Breakfast",
+            "carb": 27.6,
+            "protein": 25,
+            "fat": 27.6
+          },
+          {
+            "id": "9b6bc310-b0a0-4afb-9abc-222fc9ea9035",
+            "name": "Ton Balıklı Makarna",
+            "carb": 172,
+            "protein": 50,
+            "fat": 33
+          }
+        ]
+      },
+      "carb": 199.6,
+      "protein": 75,
+      "fat": 60.6,
+      "kcal": 1643.8000000000002,
+      "updatedAt": 1795983509884
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "base": {
+        "carb": null,
+        "protein": null,
+        "fat": null,
+        "meals": [
+          {
+            "id": "fbfe9539-4564-4b5b-b5fb-e65ddbdccc87",
+            "name": "Breakfast",
+            "carb": 27.6,
+            "protein": 25,
+            "fat": 27.6
+          }
+        ]
+      },
+      "carb": 27.6,
+      "protein": 25,
+      "fat": 27.6,
+      "kcal": 458.8,
+      "updatedAt": 1795975820269
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "base": {
+        "carb": 0,
+        "protein": 0,
+        "fat": 0
+      },
+      "meals": [
+        {
+          "carb": 172,
+          "protein": 50,
+          "fat": 33,
+          "name": "Ton Balıklı Makarna",
+          "id": "2026-12-01-Ton Balıklı Makarna-0"
+        },
+        {
+          "carb": 278.6,
+          "protein": 49,
+          "fat": 19,
+          "name": "Mantı",
+          "id": "2026-12-01-Mantı-1"
+        }
+      ],
+      "carb": 450.6,
+      "protein": 99,
+      "fat": 52,
+      "kcal": 2666.4,
+      "updatedAt": 1796214931957
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "base": {
+        "carb": null,
+        "protein": null,
+        "fat": null,
+        "meals": [
+          {
+            "id": "ed175e53-8bc3-497b-af34-c7ba2ee0ff18",
+            "name": "Breakfast",
+            "carb": 27.6,
+            "protein": 25,
+            "fat": 27.6
+          }
+        ]
+      },
+      "carb": 27.6,
+      "protein": 25,
+      "fat": 27.6,
+      "kcal": 458.8,
+      "updatedAt": 1796214963959
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "base": {
+        "carb": 0,
+        "protein": 0,
+        "fat": 0
+      },
+      "meals": [
+        {
+          "carb": 27.6,
+          "protein": 25,
+          "fat": 27.6,
+          "name": "Breakfast",
+          "id": "2026-12-03-Breakfast-0"
+        },
+        {
+          "carb": 172,
+          "protein": 50,
+          "fat": 33,
+          "name": "Ton Balıklı Makarna",
+          "id": "2026-12-03-Ton Balıklı Makarna-1"
+        }
+      ],
+      "carb": 199.6,
+      "protein": 75,
+      "fat": 60.6,
+      "kcal": 1643.8,
+      "updatedAt": 1796345168972
+    }
+  },
+  "habits": {
+    "2026-11-26": {
+      "date": "2026-11-26",
+      "cigarettes": [
+        {
+          "id": "1228bbf0-ad87-4946-bcc3-5acdfe4b7dda",
+          "count": 20,
+          "at": 1795726305851
+        }
+      ],
+      "creatine": {
+        "amount": null,
+        "at": 1795722543094
+      }
+    },
+    "2026-11-27": {
+      "date": "2026-11-27",
+      "cigarettes": [
+        {
+          "id": "b408d72b-28a3-4958-9616-2a40c507c75e",
+          "count": 21,
+          "at": 1795800810104
+        }
+      ],
+      "creatine": {
+        "amount": null,
+        "at": 1795806902203
+      }
+    },
+    "2026-11-28": {
+      "date": "2026-11-28",
+      "cigarettes": [],
+      "creatine": {
+        "amount": null,
+        "at": 1795881761325
+      }
+    },
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "cigarettes": [],
+      "creatine": {
+        "amount": null,
+        "at": 1795972728117
+      }
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "cigarettes": [],
+      "creatine": {
+        "amount": null,
+        "at": 1796111817499
+      }
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "cigarettes": [],
+      "creatine": {
+        "amount": null,
+        "at": 1796238420972
+      }
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "cigarettes": [],
+      "creatine": {
+        "amount": null,
+        "at": 1796345165140
+      }
+    }
+  },
+  "exams": {
+    "id": "exams-2026-fall",
+    "courses": [
+      {
+        "id": "ae0f551c-c95b-43ff-8bac-56044bf6bdae",
+        "name": "Mikrobiyoloji",
+        "midterm": "",
+        "final": ""
+      },
+      {
+        "id": "9ee14757-a79b-451a-a565-23e2b3a9c039",
+        "name": "Halk Sağlığı",
+        "midterm": "",
+        "final": ""
+      },
+      {
+        "id": "17bffb55-22f2-4419-acb8-cc76b3eb5f2f",
+        "name": "Anatomi",
+        "midterm": "",
+        "final": ""
+      },
+      {
+        "id": "eca82f0d-61f6-473c-8381-c4e2966306ef",
+        "name": "Matematik",
+        "midterm": "",
+        "final": ""
+      },
+      {
+        "id": "4c7bd391-094e-4df3-b07e-4e8efe00fb74",
+        "name": "Fizyoloji",
+        "midterm": "",
+        "final": ""
+      },
+      {
+        "id": "4218f250-5a32-4dee-9f6d-248e1d53dbff",
+        "name": "Sosyoloji",
+        "midterm": "",
+        "final": ""
+      }
+    ],
+    "updatedAt": 1796345711538
   }
 }
