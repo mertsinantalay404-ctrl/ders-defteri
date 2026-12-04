@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796346984024,
+  "updatedAt": 1796347005463,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -188,19 +188,29 @@
   },
   "courseNotes": {
     "Anatomi": {
-      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
-      "updatedAt": 1793283394947,
+      "courseId": "96aa8685-e89b-4127-a304-f831fb111ded",
       "courseName": "Anatomi",
-      "courseId": "ff8c9e76-0dda-4ddd-94d5-3c73288aa4f7"
+      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
+      "updatedAt": 1793283394947
     },
     "Matematik": {
-      "text": "slayt 6 ",
-      "updatedAt": 1793832267865,
+      "courseId": "ee39c3a8-6112-4f98-84cf-fa615c73534f",
       "courseName": "Matematik",
-      "courseId": "ef9fb19b-7ade-4adf-a4a6-33834179a846"
+      "text": "slayt 6 ",
+      "updatedAt": 1793832267865
     }
   },
   "water": {
+    "2026-11-23": {
+      "date": "2026-11-23",
+      "sips": [],
+      "updatedAt": 1795465946136
+    },
+    "2026-11-24": {
+      "date": "2026-11-24",
+      "steps": [],
+      "updatedAt": 1795474461304
+    },
     "2026-11-25": {
       "date": "2026-11-25",
       "steps": [
