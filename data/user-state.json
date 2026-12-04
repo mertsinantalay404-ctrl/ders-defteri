@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796347245900,
+  "updatedAt": 1796347247898,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2046,7 +2046,7 @@
       {
         "id": "eca82f0d-61f6-473c-8381-c4e2966306ef",
         "name": "Matematik",
-        "midterm": "",
+        "midterm": "85",
         "final": ""
       },
       {
@@ -2062,6 +2062,6 @@
         "final": ""
       }
     ],
-    "updatedAt": 1796347244994
+    "updatedAt": 1796347246993
   }
 }
