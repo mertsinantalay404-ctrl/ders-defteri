@@ -1,14 +1,14 @@
 {
-  "updatedAt": 1796419939223,
+  "updatedAt": 1796506700558,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
-      "text": "",
+      "text": null,
       "updatedAt": 1793468887272
     },
     "2026-10-29": {
       "date": "2026-10-29",
-      "text": "",
+      "text": null,
       "updatedAt": 1794355156052
     },
     "2026-10-30": {
@@ -103,137 +103,17 @@
     },
     "2026-11-17": {
       "date": "2026-11-17",
-      "format": 2,
-      "plan": {
-        "category": "pull",
-        "title": "Pull Day",
-        "exercises": [
-          {
-            "name": "Lat Pulldown"
-          },
-          {
-            "name": "Cable Row"
-          },
-          {
-            "name": "Seated Row"
-          },
-          {
-            "name": "Deadlift"
-          },
-          {
-            "name": "Reverse Fly"
-          },
-          {
-            "name": "Cable Curl"
-          },
-          {
-            "name": "Hammer Curl"
-          },
-          {
-            "name": "Reverse Barbell Curl"
-          }
-        ]
-      },
-      "note": "",
-      "session": {
-        "status": "active",
-        "startedAt": 1795490713328,
-        "finishedAt": 0,
-        "restUntil": 0,
-        "exercises": [
-          {
-            "name": "Lat Pulldown",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Row",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Seated Row",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Deadlift",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Reverse Fly",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Curl",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Hammer Curl",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Reverse Barbell Curl",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          }
-        ]
-      },
       "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Reverse Barbell Curl",
       "updatedAt": 1795490729667
     },
     "2026-11-20": {
       "date": "2026-11-20",
-      "text": "",
+      "text": null,
       "updatedAt": 1794356385889
     },
     "2026-11-21": {
       "date": "2026-11-21",
-      "text": "",
+      "text": null,
       "updatedAt": 1794356395328
     },
     "2026-11-22": {
@@ -248,795 +128,26 @@
     },
     "2026-11-24": {
       "date": "2026-11-24",
-      "format": 2,
-      "plan": {
-        "category": "pull",
-        "title": "Pull Day",
-        "exercises": [
-          {
-            "name": "Lat Pulldown"
-          },
-          {
-            "name": "Cable Row"
-          },
-          {
-            "name": "Seated Row"
-          },
-          {
-            "name": "Deadlift"
-          },
-          {
-            "name": "Reverse Fly"
-          },
-          {
-            "name": "Cable Curl"
-          },
-          {
-            "name": "Hammer Curl"
-          },
-          {
-            "name": "Reverse Barbell Curl"
-          }
-        ]
-      },
-      "note": "",
-      "session": {
-        "status": "active",
-        "startedAt": 1795506286247,
-        "finishedAt": 0,
-        "restUntil": 0,
-        "exercises": [
-          {
-            "name": "Lat Pulldown",
-            "sets": [
-              {
-                "reps": "10",
-                "weight": "44",
-                "done": false
-              },
-              {
-                "reps": "11",
-                "weight": "40",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "40",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Row",
-            "sets": [
-              {
-                "reps": "17",
-                "weight": "40",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "48",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Seated Row",
-            "sets": [
-              {
-                "reps": "10",
-                "weight": "30",
-                "done": false
-              },
-              {
-                "reps": "11",
-                "weight": "30",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Deadlift",
-            "sets": [
-              {
-                "reps": "1",
-                "weight": "60",
-                "done": false
-              },
-              {
-                "reps": "1",
-                "weight": "80",
-                "done": false
-              },
-              {
-                "reps": "1",
-                "weight": "100",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Reverse Fly",
-            "sets": [
-              {
-                "reps": "12",
-                "weight": "40",
-                "done": false
-              },
-              {
-                "reps": "11",
-                "weight": "40",
-                "done": false
-              },
-              {
-                "reps": "11",
-                "weight": "40",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Curl",
-            "sets": [
-              {
-                "reps": "10",
-                "weight": "11",
-                "done": false
-              },
-              {
-                "reps": "13",
-                "weight": "11",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "11",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Hammer Curl",
-            "sets": [
-              {
-                "reps": "8",
-                "weight": "15",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "12",
-                "done": false
-              },
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Reverse Barbell Curl",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          }
-        ]
-      },
       "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Reverse Barbell Curl",
       "updatedAt": 1795511380019
     },
     "2026-11-25": {
       "date": "2026-11-25",
-      "format": 2,
-      "plan": {
-        "category": "chest",
-        "title": "Push Day Chest",
-        "exercises": [
-          {
-            "name": "Incline Bench Press"
-          },
-          {
-            "name": "Bench Press"
-          },
-          {
-            "name": "Pec Deck Fly"
-          },
-          {
-            "name": "Dumbbell Shoulder Press"
-          },
-          {
-            "name": "Cable Lateral Raise"
-          },
-          {
-            "name": "Front Raise"
-          },
-          {
-            "name": "Triceps Pushdown"
-          },
-          {
-            "name": "Single Arm Pushdown"
-          }
-        ]
-      },
-      "note": "",
-      "session": {
-        "status": "active",
-        "startedAt": 1795624251527,
-        "finishedAt": 0,
-        "restUntil": 0,
-        "exercises": [
-          {
-            "name": "Incline Bench Press",
-            "sets": [
-              {
-                "reps": "9",
-                "weight": "25",
-                "done": false
-              },
-              {
-                "reps": "6",
-                "weight": "30",
-                "done": false
-              },
-              {
-                "reps": "7",
-                "weight": "30",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Bench Press",
-            "sets": [
-              {
-                "reps": "8",
-                "weight": "60",
-                "done": false
-              },
-              {
-                "reps": "1",
-                "weight": "80",
-                "done": false
-              },
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Pec Deck Fly",
-            "sets": [
-              {
-                "reps": "12",
-                "weight": "50",
-                "done": false
-              },
-              {
-                "reps": "11",
-                "weight": "50",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "50",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Dumbbell Shoulder Press",
-            "sets": [
-              {
-                "reps": "5",
-                "weight": "55",
-                "done": false
-              },
-              {
-                "reps": "7",
-                "weight": "45",
-                "done": false
-              },
-              {
-                "reps": "9",
-                "weight": "45",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Lateral Raise",
-            "sets": [
-              {
-                "reps": "15",
-                "weight": "7",
-                "done": false
-              },
-              {
-                "reps": "15",
-                "weight": "7",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Front Raise",
-            "sets": [
-              {
-                "reps": "9",
-                "weight": "10",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Triceps Pushdown",
-            "sets": [
-              {
-                "reps": "20",
-                "weight": "40",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "48",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Single Arm Pushdown",
-            "sets": [
-              {
-                "reps": "13",
-                "weight": "11",
-                "done": false
-              },
-              {
-                "reps": "9",
-                "weight": "11",
-                "done": false
-              }
-            ]
-          }
-        ]
-      },
       "text": "Push Day Chest\n1. Incline Bench Press\n2. Bench Press\n3. Pec Deck Fly\n4. Dumbbell Shoulder Press\n5. Cable Lateral Raise\n6. Front Raise\n7. Triceps Pushdown\n8. Single Arm Pushdown",
       "updatedAt": 1796114780350
     },
     "2026-11-26": {
       "date": "2026-11-26",
-      "format": 2,
-      "plan": {
-        "category": "leg",
-        "title": "Leg Day",
-        "exercises": [
-          {
-            "name": "Leg Curl"
-          },
-          {
-            "name": "Leg Extension"
-          },
-          {
-            "name": "Squat"
-          },
-          {
-            "name": "Calf Raise"
-          }
-        ],
-        "extras": [
-          {
-            "kind": "cardio",
-            "minutes": 10
-          },
-          {
-            "kind": "abs"
-          }
-        ]
-      },
-      "note": "",
-      "session": {
-        "status": "done",
-        "startedAt": 1795720828007,
-        "finishedAt": 1795723547561,
-        "restUntil": 0,
-        "exercises": [
-          {
-            "name": "Leg Curl",
-            "sets": [
-              {
-                "reps": "15",
-                "weight": "58",
-                "done": false
-              },
-              {
-                "reps": "13",
-                "weight": "58",
-                "done": false
-              },
-              {
-                "reps": "15",
-                "weight": "58",
-                "done": false
-              },
-              {
-                "reps": "19",
-                "weight": "58",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Leg Extension",
-            "sets": [
-              {
-                "reps": "15",
-                "weight": "60",
-                "done": false
-              },
-              {
-                "reps": "15",
-                "weight": "60",
-                "done": false
-              },
-              {
-                "reps": "15",
-                "weight": "60",
-                "done": false
-              },
-              {
-                "reps": "15",
-                "weight": "60",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Squat",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Calf Raise",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          }
-        ]
-      },
       "text": "Cardio 10 dk\nABS\nLeg Day\n1. Leg Curl\n2. Leg Extension\n3. Squat\n4. Calf Raise",
       "updatedAt": 1795723547561
     },
     "2026-11-27": {
       "date": "2026-11-27",
-      "format": 2,
-      "plan": {
-        "category": "pull",
-        "title": "Pull Day",
-        "exercises": [
-          {
-            "name": "Lat Pulldown"
-          },
-          {
-            "name": "Cable Row"
-          },
-          {
-            "name": "Seated Row"
-          },
-          {
-            "name": "Deadlift"
-          },
-          {
-            "name": "Reverse Fly"
-          },
-          {
-            "name": "Cable Curl"
-          },
-          {
-            "name": "Hammer Curl"
-          },
-          {
-            "name": "Barbell Curl"
-          }
-        ],
-        "extras": []
-      },
-      "note": "",
-      "session": {
-        "status": "done",
-        "startedAt": 1795795147298,
-        "finishedAt": 1795800788844,
-        "restUntil": 0,
-        "exercises": [
-          {
-            "name": "Lat Pulldown",
-            "sets": [
-              {
-                "reps": "10",
-                "weight": "48",
-                "done": false
-              },
-              {
-                "reps": "8",
-                "weight": "48",
-                "done": false
-              },
-              {
-                "reps": "8",
-                "weight": "48",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Row",
-            "sets": [
-              {
-                "reps": "17",
-                "weight": "44",
-                "done": false
-              },
-              {
-                "reps": "11",
-                "weight": "44",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "44",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Seated Row",
-            "sets": [
-              {
-                "reps": "12",
-                "weight": "30",
-                "done": false
-              },
-              {
-                "reps": "11",
-                "weight": "30",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Deadlift",
-            "sets": [
-              {
-                "reps": "5",
-                "weight": "60",
-                "done": false
-              },
-              {
-                "reps": "2",
-                "weight": "80",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Reverse Fly",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Curl",
-            "sets": [
-              {
-                "reps": "12",
-                "weight": "12",
-                "done": false
-              },
-              {
-                "reps": "9",
-                "weight": "12",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Hammer Curl",
-            "sets": [
-              {
-                "reps": "10",
-                "weight": "12,5",
-                "done": false
-              },
-              {
-                "reps": "11",
-                "weight": "12,5",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Barbell Curl",
-            "sets": [
-              {
-                "reps": "12",
-                "weight": "15",
-                "done": false
-              },
-              {
-                "reps": "10",
-                "weight": "20",
-                "done": false
-              }
-            ]
-          }
-        ]
-      },
       "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
       "updatedAt": 1795800788844
     },
     "2026-11-28": {
       "date": "2026-11-28",
-      "format": 2,
-      "plan": {
-        "category": "chest",
-        "title": "Push Day Chest",
-        "exercises": [
-          {
-            "name": "Incline Bench Press"
-          },
-          {
-            "name": "Bench Press"
-          },
-          {
-            "name": "Pec Deck Fly"
-          },
-          {
-            "name": "Dumbbell Shoulder Press"
-          },
-          {
-            "name": "Cable Lateral Raise"
-          },
-          {
-            "name": "Front Raise"
-          },
-          {
-            "name": "Triceps Pushdown"
-          },
-          {
-            "name": "Single Arm Pushdown"
-          }
-        ],
-        "extras": []
-      },
-      "note": "",
-      "session": {
-        "status": "active",
-        "startedAt": 1795875034195,
-        "finishedAt": 0,
-        "restUntil": 0,
-        "exercises": [
-          {
-            "name": "Incline Bench Press",
-            "sets": [
-              {
-                "reps": "11",
-                "weight": "25",
-                "done": false
-              },
-              {
-                "reps": "7",
-                "weight": "30",
-                "done": false
-              },
-              {
-                "reps": "5",
-                "weight": "30",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Bench Press",
-            "sets": [
-              {
-                "reps": "4",
-                "weight": "70",
-                "done": false
-              },
-              {
-                "reps": "1",
-                "weight": "80",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Pec Deck Fly",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Dumbbell Shoulder Press",
-            "sets": [
-              {
-                "reps": "8",
-                "weight": "40",
-                "done": false
-              },
-              {
-                "reps": "8",
-                "weight": "40",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Lateral Raise",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Front Raise",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Triceps Pushdown",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Single Arm Pushdown",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          }
-        ]
-      },
       "text": "Push Day Chest\n1. Incline Bench Press\n2. Bench Press\n3. Pec Deck Fly\n4. Dumbbell Shoulder Press\n5. Cable Lateral Raise\n6. Front Raise\n7. Triceps Pushdown\n8. Single Arm Pushdown",
       "updatedAt": 1795881767992
     },
@@ -1047,366 +158,11 @@
     },
     "2026-11-30": {
       "date": "2026-11-30",
-      "format": 2,
-      "plan": {
-        "category": "pull",
-        "title": "Pull Day",
-        "exercises": [
-          {
-            "name": "Lat Pulldown"
-          },
-          {
-            "name": "Cable Row"
-          },
-          {
-            "name": "Seated Row"
-          },
-          {
-            "name": "Deadlift"
-          },
-          {
-            "name": "Reverse Fly"
-          },
-          {
-            "name": "Cable Curl"
-          },
-          {
-            "name": "Hammer Curl"
-          },
-          {
-            "name": "Barbell Curl"
-          }
-        ],
-        "extras": []
-      },
-      "note": "",
-      "session": {
-        "status": "done",
-        "startedAt": 1796054892558,
-        "finishedAt": 1796058546686,
-        "restUntil": 0,
-        "exercises": [
-          {
-            "name": "Lat Pulldown",
-            "sets": [
-              {
-                "reps": "11",
-                "weight": "44",
-                "done": false
-              },
-              {
-                "reps": "10",
-                "weight": "44",
-                "done": false
-              },
-              {
-                "reps": "1109",
-                "weight": "40,9",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Row",
-            "sets": [
-              {
-                "reps": "13",
-                "weight": "44",
-                "done": false
-              },
-              {
-                "reps": "13",
-                "weight": "44",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Seated Row",
-            "sets": [
-              {
-                "reps": "10",
-                "weight": "30",
-                "done": false
-              },
-              {
-                "reps": "14",
-                "weight": "30",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Deadlift",
-            "sets": [
-              {
-                "reps": "5",
-                "weight": "75",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Reverse Fly",
-            "sets": [
-              {
-                "reps": "15",
-                "weight": "35",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "45",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Curl",
-            "sets": [
-              {
-                "reps": "15",
-                "weight": "13",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "20",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "20",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Hammer Curl",
-            "sets": [
-              {
-                "reps": "11",
-                "weight": "15",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Barbell Curl",
-            "sets": [
-              {
-                "reps": "12",
-                "weight": "",
-                "done": false
-              },
-              {
-                "reps": "15",
-                "weight": "",
-                "done": false
-              },
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          }
-        ]
-      },
       "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
       "updatedAt": 1796058546686
     },
     "2026-12-01": {
       "date": "2026-12-01",
-      "format": 2,
-      "plan": {
-        "category": "chest",
-        "title": "Push Day Chest",
-        "exercises": [
-          {
-            "name": "Incline Bench Press"
-          },
-          {
-            "name": "Bench Press"
-          },
-          {
-            "name": "Pec Deck Fly"
-          },
-          {
-            "name": "Dumbbell Shoulder Press"
-          },
-          {
-            "name": "Cable Lateral Raise"
-          },
-          {
-            "name": "Front Raise"
-          },
-          {
-            "name": "Triceps Pushdown"
-          },
-          {
-            "name": "Single Arm Pushdown"
-          }
-        ],
-        "extras": [
-          {
-            "kind": "abs"
-          },
-          {
-            "kind": "cardio",
-            "minutes": 30
-          }
-        ]
-      },
-      "note": "",
-      "session": {
-        "status": "done",
-        "startedAt": 1796113369757,
-        "finishedAt": 1796119538599,
-        "restUntil": 0,
-        "exercises": [
-          {
-            "name": "Incline Bench Press",
-            "sets": [
-              {
-                "reps": "5",
-                "weight": "30",
-                "done": false
-              },
-              {
-                "reps": "5",
-                "weight": "30",
-                "done": false
-              },
-              {
-                "reps": "5",
-                "weight": "30",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Bench Press",
-            "sets": [
-              {
-                "reps": "11",
-                "weight": "60",
-                "done": false
-              },
-              {
-                "reps": "1",
-                "weight": "80",
-                "done": false
-              },
-              {
-                "reps": "9",
-                "weight": "60",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Pec Deck Fly",
-            "sets": [
-              {
-                "reps": "13",
-                "weight": "50",
-                "done": false
-              },
-              {
-                "reps": "9",
-                "weight": "55",
-                "done": false
-              },
-              {
-                "reps": "9",
-                "weight": "55",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Dumbbell Shoulder Press",
-            "sets": [
-              {
-                "reps": "13",
-                "weight": "45",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "50",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Lateral Raise",
-            "sets": [
-              {
-                "reps": "9",
-                "weight": "",
-                "done": false
-              },
-              {
-                "reps": "9",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Front Raise",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Triceps Pushdown",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "57",
-                "done": false
-              },
-              {
-                "reps": "",
-                "weight": "57",
-                "done": false
-              },
-              {
-                "reps": "",
-                "weight": "37",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Single Arm Pushdown",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "13",
-                "done": false
-              },
-              {
-                "reps": "",
-                "weight": "13",
-                "done": false
-              },
-              {
-                "reps": "",
-                "weight": "13",
-                "done": false
-              }
-            ]
-          }
-        ]
-      },
       "text": "ABS\nCardio 30 dk\nPush Day Chest\n1. Incline Bench Press\n2. Bench Press\n3. Pec Deck Fly\n4. Dumbbell Shoulder Press\n5. Cable Lateral Raise\n6. Front Raise\n7. Triceps Pushdown\n8. Single Arm Pushdown",
       "updatedAt": 1796119544951
     },
@@ -1419,184 +175,13 @@
         "exercises": [],
         "extras": []
       },
-      "note": "",
+      "note": null,
       "session": null,
       "text": "Rest Day",
       "updatedAt": 1796238405788
     },
     "2026-12-03": {
       "date": "2026-12-03",
-      "format": 2,
-      "plan": {
-        "category": "pull",
-        "title": "Pull Day",
-        "exercises": [
-          {
-            "name": "Lat Pulldown"
-          },
-          {
-            "name": "Cable Row"
-          },
-          {
-            "name": "Seated Row"
-          },
-          {
-            "name": "Deadlift"
-          },
-          {
-            "name": "Reverse Fly"
-          },
-          {
-            "name": "Cable Curl"
-          },
-          {
-            "name": "Hammer Curl"
-          },
-          {
-            "name": "Barbell Curl"
-          }
-        ],
-        "extras": []
-      },
-      "note": "",
-      "session": {
-        "status": "done",
-        "startedAt": 1796310217877,
-        "finishedAt": 1796313612482,
-        "restUntil": 0,
-        "exercises": [
-          {
-            "name": "Lat Pulldown",
-            "sets": [
-              {
-                "reps": "11",
-                "weight": "44",
-                "done": false
-              },
-              {
-                "reps": "10",
-                "weight": "44",
-                "done": false
-              },
-              {
-                "reps": "11",
-                "weight": "44",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Row",
-            "sets": [
-              {
-                "reps": "12",
-                "weight": "44",
-                "done": false
-              },
-              {
-                "reps": "14",
-                "weight": "44",
-                "done": false
-              },
-              {
-                "reps": "13",
-                "weight": "44",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Seated Row",
-            "sets": [
-              {
-                "reps": "10",
-                "weight": "30",
-                "done": false
-              },
-              {
-                "reps": "11",
-                "weight": "30",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Deadlift",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Reverse Fly",
-            "sets": [
-              {
-                "reps": "9",
-                "weight": "50",
-                "done": false
-              },
-              {
-                "reps": "12",
-                "weight": "40",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Curl",
-            "sets": [
-              {
-                "reps": "10",
-                "weight": "20",
-                "done": false
-              },
-              {
-                "reps": "11",
-                "weight": "20",
-                "done": false
-              },
-              {
-                "reps": "9",
-                "weight": "20",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Hammer Curl",
-            "sets": [
-              {
-                "reps": "13",
-                "weight": "12,5",
-                "done": false
-              },
-              {
-                "reps": "7",
-                "weight": "12,5",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Barbell Curl",
-            "sets": [
-              {
-                "reps": "12",
-                "weight": "20",
-                "done": false
-              },
-              {
-                "reps": "10",
-                "weight": "20",
-                "done": false
-              }
-            ]
-          }
-        ]
-      },
       "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
       "updatedAt": 1796313612482
     },
@@ -1773,17 +358,17 @@
     }
   },
   "courseNotes": {
-    "Anatomi": {
-      "courseId": "96aa8685-e89b-4127-a304-f831fb111ded",
-      "courseName": "Anatomi",
-      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
-      "updatedAt": 1793283394947
-    },
     "Matematik": {
-      "courseId": "9f06be6f-669e-42cf-b3cf-847c09e5c4f1",
-      "courseName": "Matematik",
       "text": "slayt 6 ",
-      "updatedAt": 1793832267865
+      "updatedAt": 1793832267865,
+      "courseName": "Matematik",
+      "courseId": "ef9fb19b-7ade-4adf-a4a6-33834179a846"
+    },
+    "Anatomi": {
+      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
+      "updatedAt": 1793283394947,
+      "courseName": "Anatomi",
+      "courseId": "ff8c9e76-0dda-4ddd-94d5-3c73288aa4f7"
     }
   },
   "water": {
@@ -1907,56 +492,49 @@
       },
       "meals": [
         {
-          "id": "18c1ba0f-20b8-462c-9be7-bb32589b4ebe",
-          "name": "",
-          "carb": 27.5,
-          "protein": 25,
-          "fat": 27
-        },
-        {
-          "id": "3a9f9bc8-f956-40c0-a299-3c3cb08f5675",
-          "name": "Mantı",
           "carb": 278.6,
           "protein": 49,
-          "fat": 19
+          "fat": 19,
+          "name": "Mantı",
+          "id": "2026-11-27-Mantı-0"
         },
         {
-          "id": "983c8927-912a-4d06-84d8-3e4813d0837c",
-          "name": "Ton Balıklı Makarna",
           "carb": 172,
           "protein": 50,
-          "fat": 33
+          "fat": 33,
+          "name": "Ton Balıklı Makarna",
+          "id": "2026-11-27-Ton Balıklı Makarna-1"
         }
       ],
-      "carb": 478.1,
-      "protein": 124,
-      "fat": 79,
-      "kcal": 3119.4,
+      "carb": 450.6,
+      "protein": 99,
+      "fat": 52,
+      "kcal": 2666.4,
       "updatedAt": 1795815170852
     },
     "2026-11-28": {
       "date": "2026-11-28",
       "base": {
-        "carb": 0,
-        "protein": 0,
-        "fat": 0
+        "carb": null,
+        "protein": null,
+        "fat": null,
+        "meals": [
+          {
+            "id": "d710db55-2b70-4b63-930b-b91916213fd3",
+            "name": "Breakfast",
+            "carb": 27.6,
+            "protein": 25,
+            "fat": 27.6
+          },
+          {
+            "id": "50f22891-3e5e-4a71-ab6e-497dff08f3c7",
+            "name": "Ton Balıklı Makarna",
+            "carb": 172,
+            "protein": 50,
+            "fat": 33
+          }
+        ]
       },
-      "meals": [
-        {
-          "id": "d710db55-2b70-4b63-930b-b91916213fd3",
-          "name": "Breakfast",
-          "carb": 27.6,
-          "protein": 25,
-          "fat": 27.6
-        },
-        {
-          "id": "50f22891-3e5e-4a71-ab6e-497dff08f3c7",
-          "name": "Ton Balıklı Makarna",
-          "carb": 172,
-          "protein": 50,
-          "fat": 33
-        }
-      ],
       "carb": 199.6,
       "protein": 75,
       "fat": 60.6,
@@ -1966,26 +544,26 @@
     "2026-11-29": {
       "date": "2026-11-29",
       "base": {
-        "carb": 0,
-        "protein": 0,
-        "fat": 0
+        "carb": null,
+        "protein": null,
+        "fat": null,
+        "meals": [
+          {
+            "id": "66000207-26e3-4cea-a78a-51c212eb49ee",
+            "name": "Breakfast",
+            "carb": 27.6,
+            "protein": 25,
+            "fat": 27.6
+          },
+          {
+            "id": "9b6bc310-b0a0-4afb-9abc-222fc9ea9035",
+            "name": "Ton Balıklı Makarna",
+            "carb": 172,
+            "protein": 50,
+            "fat": 33
+          }
+        ]
       },
-      "meals": [
-        {
-          "id": "66000207-26e3-4cea-a78a-51c212eb49ee",
-          "name": "Breakfast",
-          "carb": 27.6,
-          "protein": 25,
-          "fat": 27.6
-        },
-        {
-          "id": "9b6bc310-b0a0-4afb-9abc-222fc9ea9035",
-          "name": "Ton Balıklı Makarna",
-          "carb": 172,
-          "protein": 50,
-          "fat": 33
-        }
-      ],
       "carb": 199.6,
       "protein": 75,
       "fat": 60.6,
@@ -1995,19 +573,19 @@
     "2026-11-30": {
       "date": "2026-11-30",
       "base": {
-        "carb": 0,
-        "protein": 0,
-        "fat": 0
+        "carb": null,
+        "protein": null,
+        "fat": null,
+        "meals": [
+          {
+            "id": "fbfe9539-4564-4b5b-b5fb-e65ddbdccc87",
+            "name": "Breakfast",
+            "carb": 27.6,
+            "protein": 25,
+            "fat": 27.6
+          }
+        ]
       },
-      "meals": [
-        {
-          "id": "fbfe9539-4564-4b5b-b5fb-e65ddbdccc87",
-          "name": "Breakfast",
-          "carb": 27.6,
-          "protein": 25,
-          "fat": 27.6
-        }
-      ],
       "carb": 27.6,
       "protein": 25,
       "fat": 27.6,
@@ -2023,49 +601,42 @@
       },
       "meals": [
         {
-          "id": "4afea2c6-6cec-45be-be82-6dade33b06c7",
-          "name": "Ton Balıklı Makarna",
           "carb": 172,
           "protein": 50,
-          "fat": 33
-        },
-        {
-          "id": "3615c56d-346b-4d01-983f-a396d9415c8e",
+          "fat": 33,
           "name": "Ton Balıklı Makarna",
-          "carb": 172,
-          "protein": 50,
-          "fat": 33
+          "id": "2026-12-01-Ton Balıklı Makarna-0"
         },
         {
-          "id": "cf783690-9a34-41c6-bbfa-e0c0c0c92099",
-          "name": "Mantı",
           "carb": 278.6,
           "protein": 49,
-          "fat": 19
+          "fat": 19,
+          "name": "Mantı",
+          "id": "2026-12-01-Mantı-1"
         }
       ],
-      "carb": 622.6,
-      "protein": 149,
-      "fat": 85,
-      "kcal": 3851.4,
+      "carb": 450.6,
+      "protein": 99,
+      "fat": 52,
+      "kcal": 2666.4,
       "updatedAt": 1796214931957
     },
     "2026-12-02": {
       "date": "2026-12-02",
       "base": {
-        "carb": 0,
-        "protein": 0,
-        "fat": 0
+        "carb": null,
+        "protein": null,
+        "fat": null,
+        "meals": [
+          {
+            "id": "ed175e53-8bc3-497b-af34-c7ba2ee0ff18",
+            "name": "Breakfast",
+            "carb": 27.6,
+            "protein": 25,
+            "fat": 27.6
+          }
+        ]
       },
-      "meals": [
-        {
-          "id": "ed175e53-8bc3-497b-af34-c7ba2ee0ff18",
-          "name": "Breakfast",
-          "carb": 27.6,
-          "protein": 25,
-          "fat": 27.6
-        }
-      ],
       "carb": 27.6,
       "protein": 25,
       "fat": 27.6,
@@ -2081,31 +652,24 @@
       },
       "meals": [
         {
-          "id": "b592e645-7b09-4307-8e90-268912d2b7f2",
-          "name": "Breakfast",
           "carb": 27.6,
           "protein": 25,
-          "fat": 27.6
+          "fat": 27.6,
+          "name": "Breakfast",
+          "id": "2026-12-03-Breakfast-0"
         },
         {
-          "id": "a14bd914-d3bf-4095-8ba2-a761e023c959",
-          "name": "Ton Balıklı Makarna",
           "carb": 172,
           "protein": 50,
-          "fat": 33
-        },
-        {
-          "id": "61a12c92-ca9b-4226-9643-a620fbaae04f",
+          "fat": 33,
           "name": "Ton Balıklı Makarna",
-          "carb": 172,
-          "protein": 50,
-          "fat": 33
+          "id": "2026-12-03-Ton Balıklı Makarna-1"
         }
       ],
-      "carb": 371.6,
-      "protein": 125,
-      "fat": 93.6,
-      "kcal": 2828.8,
+      "carb": 199.6,
+      "protein": 75,
+      "fat": 60.6,
+      "kcal": 1643.8,
       "updatedAt": 1796345168972
     },
     "2026-12-04": {
@@ -2156,7 +720,7 @@
         }
       ],
       "creatine": {
-        "amount": "",
+        "amount": null,
         "at": 1795722543094
       }
     },
@@ -2170,7 +734,7 @@
         }
       ],
       "creatine": {
-        "amount": "",
+        "amount": null,
         "at": 1795806902203
       }
     },
@@ -2178,7 +742,7 @@
       "date": "2026-11-28",
       "cigarettes": [],
       "creatine": {
-        "amount": "",
+        "amount": null,
         "at": 1795881761325
       }
     },
@@ -2186,7 +750,7 @@
       "date": "2026-11-29",
       "cigarettes": [],
       "creatine": {
-        "amount": "",
+        "amount": null,
         "at": 1795972728117
       }
     },
@@ -2194,7 +758,7 @@
       "date": "2026-12-01",
       "cigarettes": [],
       "creatine": {
-        "amount": "",
+        "amount": null,
         "at": 1796111817499
       }
     },
@@ -2202,7 +766,7 @@
       "date": "2026-12-02",
       "cigarettes": [],
       "creatine": {
-        "amount": "",
+        "amount": null,
         "at": 1796238420972
       }
     },
@@ -2210,7 +774,7 @@
       "date": "2026-12-03",
       "cigarettes": [],
       "creatine": {
-        "amount": "",
+        "amount": null,
         "at": 1796345165140
       }
     },
@@ -2222,6 +786,15 @@
         "at": 1796401848078
       },
       "updatedAt": 1796401848078
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "cigarettes": [],
+      "creatine": {
+        "amount": "",
+        "at": 1796506699654
+      },
+      "updatedAt": 1796506699654
     }
   },
   "exams": {
