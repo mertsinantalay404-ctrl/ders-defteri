@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796572712900,
+  "updatedAt": 1796575377904,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -1775,132 +1775,15 @@
       "date": "2026-12-06",
       "format": 2,
       "plan": {
-        "category": "pull",
-        "title": "Pull Day",
-        "exercises": [
-          {
-            "name": "Lat Pulldown"
-          },
-          {
-            "name": "Cable Row"
-          },
-          {
-            "name": "Seated Row"
-          },
-          {
-            "name": "Deadlift"
-          },
-          {
-            "name": "Reverse Fly"
-          },
-          {
-            "name": "Cable Curl"
-          },
-          {
-            "name": "Hammer Curl"
-          },
-          {
-            "name": "Barbell Curl"
-          }
-        ],
+        "category": "rest",
+        "title": "Rest Day",
+        "exercises": [],
         "extras": []
       },
       "note": "",
-      "session": {
-        "status": "active",
-        "startedAt": 1796572703853,
-        "finishedAt": 1796572709547,
-        "restUntil": 0,
-        "exercises": [
-          {
-            "name": "Lat Pulldown",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              },
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Row",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Seated Row",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Deadlift",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Reverse Fly",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Curl",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Hammer Curl",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Barbell Curl",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          }
-        ]
-      },
-      "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
-      "updatedAt": 1796572711996
+      "session": null,
+      "text": "Rest Day",
+      "updatedAt": 1796575376996
     }
   },
   "courseNotes": {
