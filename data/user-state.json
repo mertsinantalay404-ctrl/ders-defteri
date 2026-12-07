@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796661253936,
+  "updatedAt": 1796661256276,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -1850,8 +1850,8 @@
             "name": "Cable Row",
             "sets": [
               {
-                "reps": "43",
-                "weight": "",
+                "reps": "13",
+                "weight": "44",
                 "done": false
               }
             ]
@@ -1919,7 +1919,7 @@
         ]
       },
       "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
-      "updatedAt": 1796661252068
+      "updatedAt": 1796661256084
     }
   },
   "courseNotes": {
