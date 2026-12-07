@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796658772717,
+  "updatedAt": 1796660740291,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -1784,6 +1784,45 @@
       "session": null,
       "text": "Rest Day",
       "updatedAt": 1796575376996
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "format": 2,
+      "plan": {
+        "category": "pull",
+        "title": "Pull Day",
+        "exercises": [
+          {
+            "name": "Lat Pulldown"
+          },
+          {
+            "name": "Cable Row"
+          },
+          {
+            "name": "Seated Row"
+          },
+          {
+            "name": "Deadlift"
+          },
+          {
+            "name": "Reverse Fly"
+          },
+          {
+            "name": "Cable Curl"
+          },
+          {
+            "name": "Hammer Curl"
+          },
+          {
+            "name": "Barbell Curl"
+          }
+        ],
+        "extras": []
+      },
+      "note": "",
+      "session": null,
+      "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
+      "updatedAt": 1796660739384
     }
   },
   "courseNotes": {
