@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796575389508,
+  "updatedAt": 1796607725958,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2296,6 +2296,15 @@
         "at": 1796506699654
       },
       "updatedAt": 1796506699654
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "cigarettes": [],
+      "creatine": {
+        "amount": "",
+        "at": 1796607725049
+      },
+      "updatedAt": 1796607725049
     }
   },
   "exams": {
@@ -2305,7 +2314,7 @@
         "id": "ae0f551c-c95b-43ff-8bac-56044bf6bdae",
         "name": "Mikrobiyoloji",
         "midterm": "32",
-        "final": "65"
+        "final": ""
       },
       {
         "id": "9ee14757-a79b-451a-a565-23e2b3a9c039",
@@ -2338,6 +2347,6 @@
         "final": ""
       }
     ],
-    "updatedAt": 1796575388602
+    "updatedAt": 1796575390665
   }
 }
