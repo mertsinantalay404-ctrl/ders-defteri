@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796769600848,
+  "updatedAt": 1796774161678,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -516,12 +516,12 @@
             "sets": [
               {
                 "reps": "15",
-                "weight": "20",
+                "weight": "15",
                 "done": false
               },
               {
                 "reps": "13",
-                "weight": "20",
+                "weight": "15",
                 "done": false
               }
             ]
@@ -549,7 +549,7 @@
         ]
       },
       "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
-      "updatedAt": 1796663452374
+      "updatedAt": 1796663508903
     },
     "2026-12-08": {
       "date": "2026-12-08",
@@ -719,17 +719,17 @@
     }
   },
   "courseNotes": {
-    "Matematik": {
-      "text": "slayt 6 ",
-      "updatedAt": 1793832267865,
-      "courseName": "Matematik",
-      "courseId": "ef9fb19b-7ade-4adf-a4a6-33834179a846"
-    },
     "Anatomi": {
-      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
-      "updatedAt": 1793283394947,
+      "courseId": "96aa8685-e89b-4127-a304-f831fb111ded",
       "courseName": "Anatomi",
-      "courseId": "ff8c9e76-0dda-4ddd-94d5-3c73288aa4f7"
+      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
+      "updatedAt": 1793283394947
+    },
+    "Matematik": {
+      "courseId": "9f06be6f-669e-42cf-b3cf-847c09e5c4f1",
+      "courseName": "Matematik",
+      "text": "slayt 6 ",
+      "updatedAt": 1793832267865
     }
   },
   "water": {
