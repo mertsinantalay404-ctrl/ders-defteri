@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796831750644,
+  "updatedAt": 1796831972785,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -786,7 +786,7 @@
               },
               {
                 "reps": "",
-                "weight": "",
+                "weight": "65",
                 "done": false
               }
             ]
@@ -814,7 +814,7 @@
         ]
       },
       "text": "Leg Day\n1. Leg Curl\n2. Leg Extension\n3. Squat\n4. Calf Raise",
-      "updatedAt": 1796831695534
+      "updatedAt": 1796831970718
     }
   },
   "courseNotes": {
