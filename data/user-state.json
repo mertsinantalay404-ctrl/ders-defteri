@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796830387844,
+  "updatedAt": 1796830392794,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -716,6 +716,33 @@
       },
       "text": "Push Day Chest\n1. Incline Bench Press\n2. Bench Press\n3. Pec Deck Fly\n4. Dumbbell Shoulder Press\n5. Cable Lateral Raise\n6. Front Raise\n7. Triceps Pushdown\n8. Single Arm Pushdown",
       "updatedAt": 1796769599944
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "format": 2,
+      "plan": {
+        "category": "leg",
+        "title": "Leg Day",
+        "exercises": [
+          {
+            "name": "Leg Curl"
+          },
+          {
+            "name": "Leg Extension"
+          },
+          {
+            "name": "Squat"
+          },
+          {
+            "name": "Calf Raise"
+          }
+        ],
+        "extras": []
+      },
+      "note": "",
+      "session": null,
+      "text": "Leg Day\n1. Leg Curl\n2. Leg Extension\n3. Squat\n4. Calf Raise",
+      "updatedAt": 1796830391886
     }
   },
   "courseNotes": {
