@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796830392794,
+  "updatedAt": 1796830406750,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -740,9 +740,56 @@
         "extras": []
       },
       "note": "",
-      "session": null,
+      "session": {
+        "status": "active",
+        "startedAt": 1796830405843,
+        "finishedAt": 0,
+        "restUntil": 0,
+        "exercises": [
+          {
+            "name": "Leg Curl",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          },
+          {
+            "name": "Leg Extension",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          },
+          {
+            "name": "Squat",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          },
+          {
+            "name": "Calf Raise",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          }
+        ]
+      },
       "text": "Leg Day\n1. Leg Curl\n2. Leg Extension\n3. Squat\n4. Calf Raise",
-      "updatedAt": 1796830391886
+      "updatedAt": 1796830405844
     }
   },
   "courseNotes": {
