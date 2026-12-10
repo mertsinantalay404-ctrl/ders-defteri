@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796923779488,
+  "updatedAt": 1796923885085,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -820,6 +820,20 @@
       },
       "text": "Leg Day\n1. Leg Curl\n2. Leg Extension\n3. Squat\n4. Calf Raise",
       "updatedAt": 1796831975754
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "format": 2,
+      "plan": {
+        "category": "rest",
+        "title": "Rest Day",
+        "exercises": [],
+        "extras": []
+      },
+      "note": "",
+      "session": null,
+      "text": "Rest Day",
+      "updatedAt": 1796923884179
     },
     "2026-12-11": {
       "date": "2026-12-11",
