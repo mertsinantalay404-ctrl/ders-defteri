@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796831976664,
+  "updatedAt": 1796923685010,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -823,17 +823,17 @@
     }
   },
   "courseNotes": {
-    "Anatomi": {
-      "courseId": "96aa8685-e89b-4127-a304-f831fb111ded",
-      "courseName": "Anatomi",
-      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
-      "updatedAt": 1793283394947
-    },
     "Matematik": {
-      "courseId": "9f06be6f-669e-42cf-b3cf-847c09e5c4f1",
-      "courseName": "Matematik",
       "text": "slayt 6 ",
-      "updatedAt": 1793832267865
+      "updatedAt": 1793832267865,
+      "courseName": "Matematik",
+      "courseId": "ef9fb19b-7ade-4adf-a4a6-33834179a846"
+    },
+    "Anatomi": {
+      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
+      "updatedAt": 1793283394947,
+      "courseName": "Anatomi",
+      "courseId": "ff8c9e76-0dda-4ddd-94d5-3c73288aa4f7"
     }
   },
   "water": {
@@ -1383,6 +1383,15 @@
         "at": 1796830386937
       },
       "updatedAt": 1796830386937
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "cigarettes": [],
+      "creatine": {
+        "amount": "",
+        "at": 1796923684104
+      },
+      "updatedAt": 1796923684104
     }
   },
   "exams": {
