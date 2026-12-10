@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796923685010,
+  "updatedAt": 1796923696615,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -820,6 +820,45 @@
       },
       "text": "Leg Day\n1. Leg Curl\n2. Leg Extension\n3. Squat\n4. Calf Raise",
       "updatedAt": 1796831975754
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "format": 2,
+      "plan": {
+        "category": "shoulder",
+        "title": "Push Day Shoulder",
+        "exercises": [
+          {
+            "name": "Shoulder Press"
+          },
+          {
+            "name": "Cable Lateral Raise"
+          },
+          {
+            "name": "Front Raise"
+          },
+          {
+            "name": "Incline Bench Press"
+          },
+          {
+            "name": "Bench Press"
+          },
+          {
+            "name": "Pec Deck Fly"
+          },
+          {
+            "name": "Triceps Pushdown"
+          },
+          {
+            "name": "Single Arm Pushdown"
+          }
+        ],
+        "extras": []
+      },
+      "note": "",
+      "session": null,
+      "text": "Push Day Shoulder\n1. Shoulder Press\n2. Cable Lateral Raise\n3. Front Raise\n4. Incline Bench Press\n5. Bench Press\n6. Pec Deck Fly\n7. Triceps Pushdown\n8. Single Arm Pushdown",
+      "updatedAt": 1796923695710
     }
   },
   "courseNotes": {
