@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796997424138,
+  "updatedAt": 1796997426154,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -870,96 +870,9 @@
         "extras": []
       },
       "note": "",
-      "session": {
-        "status": "done",
-        "startedAt": 1796993388363,
-        "finishedAt": 1796997422526,
-        "restUntil": 0,
-        "exercises": [
-          {
-            "name": "Lat Pulldown",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Row",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Seated Row",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Deadlift",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Reverse Fly",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Cable Curl",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Hammer Curl",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          },
-          {
-            "name": "Barbell Curl",
-            "sets": [
-              {
-                "reps": "",
-                "weight": "",
-                "done": false
-              }
-            ]
-          }
-        ]
-      },
+      "session": null,
       "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
-      "updatedAt": 1796997422526
+      "updatedAt": 1796997425244
     }
   },
   "courseNotes": {
