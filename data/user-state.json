@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797083016038,
+  "updatedAt": 1797083020312,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -1072,7 +1072,7 @@
               },
               {
                 "reps": "",
-                "weight": "",
+                "weight": "70",
                 "done": false
               }
             ]
@@ -1140,7 +1140,7 @@
         ]
       },
       "text": "Push Day Chest\n1. Incline Bench Press\n2. Bench Press\n3. Pec Deck Fly\n4. Dumbbell Shoulder Press\n5. Cable Lateral Raise\n6. Front Raise\n7. Triceps Pushdown\n8. Single Arm Pushdown",
-      "updatedAt": 1797083015114
+      "updatedAt": 1797083019406
     }
   },
   "courseNotes": {
