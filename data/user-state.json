@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797279821803,
+  "updatedAt": 1797287421426,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -1335,17 +1335,17 @@
     }
   },
   "courseNotes": {
-    "Anatomi": {
-      "courseId": "96aa8685-e89b-4127-a304-f831fb111ded",
-      "courseName": "Anatomi",
-      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
-      "updatedAt": 1793283394947
-    },
     "Matematik": {
-      "courseId": "9f06be6f-669e-42cf-b3cf-847c09e5c4f1",
-      "courseName": "Matematik",
       "text": "slayt 6 ",
-      "updatedAt": 1793832267865
+      "updatedAt": 1793832267865,
+      "courseName": "Matematik",
+      "courseId": "ef9fb19b-7ade-4adf-a4a6-33834179a846"
+    },
+    "Anatomi": {
+      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
+      "updatedAt": 1793283394947,
+      "courseName": "Anatomi",
+      "courseId": "ff8c9e76-0dda-4ddd-94d5-3c73288aa4f7"
     }
   },
   "water": {
@@ -2048,7 +2048,7 @@
         "id": "ae0f551c-c95b-43ff-8bac-56044bf6bdae",
         "name": "Mikrobiyoloji",
         "midterm": "32",
-        "final": ""
+        "final": "65"
       },
       {
         "id": "9ee14757-a79b-451a-a565-23e2b3a9c039",
@@ -2081,6 +2081,6 @@
         "final": ""
       }
     ],
-    "updatedAt": 1796607772270
+    "updatedAt": 1797287420522
   }
 }
