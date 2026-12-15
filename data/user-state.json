@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797341355931,
+  "updatedAt": 1797341363831,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -1337,40 +1337,40 @@
       "date": "2026-12-15",
       "format": 2,
       "plan": {
-        "category": "pull",
-        "title": "Pull Day",
+        "category": "chest",
+        "title": "Push Day Chest",
         "exercises": [
           {
-            "name": "Lat Pulldown"
+            "name": "Incline Bench Press"
           },
           {
-            "name": "Cable Row"
+            "name": "Bench Press"
           },
           {
-            "name": "Seated Row"
+            "name": "Pec Deck Fly"
           },
           {
-            "name": "Deadlift"
+            "name": "Dumbbell Shoulder Press"
           },
           {
-            "name": "Reverse Fly"
+            "name": "Cable Lateral Raise"
           },
           {
-            "name": "Cable Curl"
+            "name": "Front Raise"
           },
           {
-            "name": "Hammer Curl"
+            "name": "Triceps Pushdown"
           },
           {
-            "name": "Barbell Curl"
+            "name": "Single Arm Pushdown"
           }
         ],
         "extras": []
       },
       "note": "",
       "session": null,
-      "text": "Pull Day\n1. Lat Pulldown\n2. Cable Row\n3. Seated Row\n4. Deadlift\n5. Reverse Fly\n6. Cable Curl\n7. Hammer Curl\n8. Barbell Curl",
-      "updatedAt": 1797341355026
+      "text": "Push Day Chest\n1. Incline Bench Press\n2. Bench Press\n3. Pec Deck Fly\n4. Dumbbell Shoulder Press\n5. Cable Lateral Raise\n6. Front Raise\n7. Triceps Pushdown\n8. Single Arm Pushdown",
+      "updatedAt": 1797341362924
     }
   },
   "courseNotes": {
