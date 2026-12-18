@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797559961108,
+  "updatedAt": 1797559963511,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -150,8 +150,17 @@
     },
     "2026-11-21": {
       "date": "2026-11-21",
-      "text": null,
-      "updatedAt": 1794356395328
+      "format": 2,
+      "plan": {
+        "category": "rest",
+        "title": "Rest Day",
+        "exercises": [],
+        "extras": []
+      },
+      "note": "",
+      "session": null,
+      "text": "Rest Day",
+      "updatedAt": 1797559961697
     },
     "2026-11-22": {
       "date": "2026-11-22",
