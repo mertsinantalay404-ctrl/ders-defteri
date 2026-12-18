@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797630655104,
+  "updatedAt": 1797630659077,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2733,23 +2733,6 @@
         "confidence": 0.84
       },
       {
-        "id": "1e9408b1-bfda-40ab-8a13-4790d5a70198",
-        "date": "2026-12-18",
-        "name": "FL TCREA ARBOR PEARL %0 *1.400,00 ;",
-        "price": 1400,
-        "updatedAt": 1797630326655,
-        "quantity": 10,
-        "unit": "adet",
-        "unit_price": 140,
-        "total_price": 1400,
-        "product_name_original": "fl TCREA ARBOR PEARL %0 *1.400,00 ;",
-        "product_name_normalized": "FL TCREA ARBOR PEARL %0 *1.400,00 ;",
-        "currency": "TRY",
-        "store_name": "4 BEİ YU a I",
-        "purchase_date": "2026-12-18",
-        "confidence": 0.93
-      },
-      {
         "id": "7743e8e3-9335-477c-91db-1d1c17f47cd1",
         "date": "2026-12-18",
         "name": "FİLİZ KELEBEK MAKARN #0",
@@ -2784,6 +2767,6 @@
         "confidence": 0.84
       }
     ],
-    "updatedAt": 1797630654195
+    "updatedAt": 1797630658170
   }
 }
