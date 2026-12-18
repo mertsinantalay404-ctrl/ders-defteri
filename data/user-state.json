@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797632018933,
+  "updatedAt": 1797632024521,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2466,13 +2466,20 @@
           "carb": 172,
           "protein": 50,
           "fat": 33
+        },
+        {
+          "id": "50fa336b-b063-4975-a51a-d431401ea6c2",
+          "name": "Mantı",
+          "carb": 278.6,
+          "protein": 49,
+          "fat": 19
         }
       ],
-      "carb": 371.6,
-      "protein": 125,
-      "fat": 93.6,
-      "kcal": 2828.8,
-      "updatedAt": 1797632018027
+      "carb": 650.2,
+      "protein": 174,
+      "fat": 112.6,
+      "kcal": 4310.2,
+      "updatedAt": 1797632023615
     }
   },
   "habits": {
