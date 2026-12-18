@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797622511402,
+  "updatedAt": 1797622527674,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2706,8 +2706,15 @@
         "name": "Makarna",
         "price": 60,
         "updatedAt": 1797622510463
+      },
+      {
+        "id": "bafda4ea-a188-4afc-ae02-350827cb616e",
+        "date": "2026-12-18",
+        "name": "Ton b",
+        "price": 150,
+        "updatedAt": 1797622526735
       }
     ],
-    "updatedAt": 1797622510492
+    "updatedAt": 1797622526761
   }
 }
