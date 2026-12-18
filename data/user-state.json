@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797630659077,
+  "updatedAt": 1797630660851,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2716,23 +2716,6 @@
     "id": "finance",
     "entries": [
       {
-        "id": "199da013-9903-48f4-b5a0-2b9b20be45f2",
-        "date": "2026-12-18",
-        "name": "FİLİZ KELEBEK MAKARN #0",
-        "price": 59.99,
-        "updatedAt": 1797630326655,
-        "quantity": 1,
-        "unit": "adet",
-        "unit_price": 59.99,
-        "total_price": 59.99,
-        "product_name_original": "FİLİZ KELEBEK MAKARN #0",
-        "product_name_normalized": "FİLİZ KELEBEK MAKARN #0",
-        "currency": "TRY",
-        "store_name": "4 BEİ YU a I",
-        "purchase_date": "2026-12-18",
-        "confidence": 0.84
-      },
-      {
         "id": "7743e8e3-9335-477c-91db-1d1c17f47cd1",
         "date": "2026-12-18",
         "name": "FİLİZ KELEBEK MAKARN #0",
@@ -2767,6 +2750,6 @@
         "confidence": 0.84
       }
     ],
-    "updatedAt": 1797630658170
+    "updatedAt": 1797630659944
   }
 }
