@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797559958371,
+  "updatedAt": 1797559961108,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -136,8 +136,17 @@
     },
     "2026-11-20": {
       "date": "2026-11-20",
-      "text": null,
-      "updatedAt": 1794356385889
+      "format": 2,
+      "plan": {
+        "category": "rest",
+        "title": "Rest Day",
+        "exercises": [],
+        "extras": []
+      },
+      "note": "",
+      "session": null,
+      "text": "Rest Day",
+      "updatedAt": 1797559960204
     },
     "2026-11-21": {
       "date": "2026-11-21",
@@ -166,8 +175,17 @@
     },
     "2026-11-26": {
       "date": "2026-11-26",
-      "text": "Cardio 10 dk\nABS\nLeg Day\n1. Leg Curl\n2. Leg Extension\n3. Squat\n4. Calf Raise",
-      "updatedAt": 1795723547561
+      "format": 2,
+      "plan": {
+        "category": "rest",
+        "title": "Rest Day",
+        "exercises": [],
+        "extras": []
+      },
+      "note": "Cardio 10 dk\nABS\n1. Leg Curl\n2. Leg Extension\n3. Squat\n4. Calf Raise",
+      "session": null,
+      "text": "Rest Day\n\nCardio 10 dk\nABS\n1. Leg Curl\n2. Leg Extension\n3. Squat\n4. Calf Raise",
+      "updatedAt": 1797559958877
     },
     "2026-11-27": {
       "date": "2026-11-27",
