@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797630336925,
+  "updatedAt": 1797630655104,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2748,8 +2748,42 @@
         "store_name": "4 BEİ YU a I",
         "purchase_date": "2026-12-18",
         "confidence": 0.93
+      },
+      {
+        "id": "7743e8e3-9335-477c-91db-1d1c17f47cd1",
+        "date": "2026-12-18",
+        "name": "FİLİZ KELEBEK MAKARN #0",
+        "price": 59.99,
+        "updatedAt": 1797630654194,
+        "quantity": 1,
+        "unit": "adet",
+        "unit_price": 59.99,
+        "total_price": 59.99,
+        "product_name_original": "FİLİZ KELEBEK MAKARN #0",
+        "product_name_normalized": "FİLİZ KELEBEK MAKARN #0",
+        "currency": "TRY",
+        "store_name": "4 BEİ YU a I",
+        "purchase_date": "2026-12-18",
+        "confidence": 0.84
+      },
+      {
+        "id": "4cfe3d44-a68c-448a-bd52-5195fd0df011",
+        "date": "2026-12-18",
+        "name": "İS DARDANEL TON SARL KU %",
+        "price": 149.99,
+        "updatedAt": 1797630654194,
+        "quantity": 1,
+        "unit": "adet",
+        "unit_price": 149.99,
+        "total_price": 149.99,
+        "product_name_original": "is DARDANEL TON SARL KU %",
+        "product_name_normalized": "İS DARDANEL TON SARL KU %",
+        "currency": "TRY",
+        "store_name": "4 BEİ YU a I",
+        "purchase_date": "2026-12-18",
+        "confidence": 0.84
       }
     ],
-    "updatedAt": 1797630336018
+    "updatedAt": 1797630654195
   }
 }
