@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797616908807,
+  "updatedAt": 1797616910747,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -1685,9 +1685,9 @@
       },
       "note": "",
       "session": {
-        "status": "active",
+        "status": "done",
         "startedAt": 1797616907899,
-        "finishedAt": 0,
+        "finishedAt": 1797616909840,
         "restUntil": 0,
         "exercises": [
           {
@@ -1773,7 +1773,7 @@
         ]
       },
       "text": "Push Day Shoulder\n1. Shoulder Press\n2. Cable Lateral Raise\n3. Front Raise\n4. Incline Bench Press\n5. Bench Press\n6. Pec Deck Fly\n7. Triceps Pushdown\n8. Single Arm Pushdown",
-      "updatedAt": 1797616907900
+      "updatedAt": 1797616909840
     }
   },
   "courseNotes": {
