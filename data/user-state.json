@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797559313227,
+  "updatedAt": 1797559315762,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2143,14 +2143,14 @@
       "base": {
         "carb": 100,
         "protein": 0,
-        "fat": 10
+        "fat": 0
       },
       "meals": [],
       "carb": 100,
       "protein": 0,
-      "fat": 10,
-      "kcal": 490,
-      "updatedAt": 1797559312322
+      "fat": 0,
+      "kcal": 400,
+      "updatedAt": 1797559314858
     }
   },
   "habits": {
