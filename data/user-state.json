@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797560313546,
+  "updatedAt": 1797560318177,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2565,15 +2565,7 @@
   },
   "finance": {
     "id": "finance",
-    "entries": [
-      {
-        "id": "dd7b70f6-475c-48c0-b3f0-8e42dce27746",
-        "date": "2026-12-18",
-        "name": "Ekmek",
-        "price": 12.5,
-        "updatedAt": 1797560312640
-      }
-    ],
-    "updatedAt": 1797560312641
+    "entries": [],
+    "updatedAt": 1797560317273
   }
 }
