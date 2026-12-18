@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797629500822,
+  "updatedAt": 1797629553695,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -1777,17 +1777,17 @@
     }
   },
   "courseNotes": {
-    "Matematik": {
-      "text": "slayt 6 ",
-      "updatedAt": 1793832267865,
-      "courseName": "Matematik",
-      "courseId": "ef9fb19b-7ade-4adf-a4a6-33834179a846"
-    },
     "Anatomi": {
-      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
-      "updatedAt": 1793283394947,
+      "courseId": "96aa8685-e89b-4127-a304-f831fb111ded",
       "courseName": "Anatomi",
-      "courseId": "ff8c9e76-0dda-4ddd-94d5-3c73288aa4f7"
+      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
+      "updatedAt": 1793283394947
+    },
+    "Matematik": {
+      "courseId": "9f06be6f-669e-42cf-b3cf-847c09e5c4f1",
+      "courseName": "Matematik",
+      "text": "slayt 6 ",
+      "updatedAt": 1793832267865
     }
   },
   "water": {
@@ -2728,8 +2728,59 @@
         "name": "Ton b",
         "price": 150,
         "updatedAt": 1797622526735
+      },
+      {
+        "id": "c26d2858-b61e-421c-83b8-63d750563ab3",
+        "date": "2026-12-18",
+        "name": "FİLİZ KELEBEK MAKARN #0",
+        "price": 59.99,
+        "updatedAt": 1797629552785,
+        "quantity": 1,
+        "unit": "adet",
+        "unit_price": 59.99,
+        "total_price": 59.99,
+        "product_name_original": "FİLİZ KELEBEK MAKARN #0",
+        "product_name_normalized": "FİLİZ KELEBEK MAKARN #0",
+        "currency": "TRY",
+        "store_name": "4 BEİ YU a I",
+        "purchase_date": "2026-12-18",
+        "confidence": 0.84
+      },
+      {
+        "id": "748c8c8d-25a1-4eda-8112-87ee5353f79f",
+        "date": "2026-12-18",
+        "name": "İS DARDANEL TON SARL KU %",
+        "price": 149.99,
+        "updatedAt": 1797629552785,
+        "quantity": 1,
+        "unit": "adet",
+        "unit_price": 149.99,
+        "total_price": 149.99,
+        "product_name_original": "is DARDANEL TON SARL KU %",
+        "product_name_normalized": "İS DARDANEL TON SARL KU %",
+        "currency": "TRY",
+        "store_name": "4 BEİ YU a I",
+        "purchase_date": "2026-12-18",
+        "confidence": 0.84
+      },
+      {
+        "id": "d04ae9c7-e9fe-4288-878b-4207f8263f25",
+        "date": "2026-12-18",
+        "name": "FL TCREA ARBOR PEARL %0 *1.400,00 ;",
+        "price": 1400,
+        "updatedAt": 1797629552785,
+        "quantity": 10,
+        "unit": "adet",
+        "unit_price": 140,
+        "total_price": 1400,
+        "product_name_original": "fl TCREA ARBOR PEARL %0 *1.400,00 ;",
+        "product_name_normalized": "FL TCREA ARBOR PEARL %0 *1.400,00 ;",
+        "currency": "TRY",
+        "store_name": "4 BEİ YU a I",
+        "purchase_date": "2026-12-18",
+        "confidence": 0.93
       }
     ],
-    "updatedAt": 1797622526761
+    "updatedAt": 1797629552787
   }
 }
