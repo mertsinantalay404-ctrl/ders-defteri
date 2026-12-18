@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797559786312,
+  "updatedAt": 1797559792208,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2184,12 +2184,20 @@
         "protein": 0,
         "fat": 0
       },
-      "meals": [],
-      "carb": 0,
-      "protein": 0,
-      "fat": 0,
-      "kcal": 0,
-      "updatedAt": 1797559434598
+      "meals": [
+        {
+          "id": "c0b16bbb-5a06-4a83-ab17-74351c9fe150",
+          "name": "Test Çorba",
+          "carb": 12,
+          "protein": 8,
+          "fat": 4
+        }
+      ],
+      "carb": 12,
+      "protein": 8,
+      "fat": 4,
+      "kcal": 116,
+      "updatedAt": 1797559791305
     }
   },
   "habits": {
