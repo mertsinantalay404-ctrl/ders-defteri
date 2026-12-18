@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797630334580,
+  "updatedAt": 1797630336925,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2733,23 +2733,6 @@
         "confidence": 0.84
       },
       {
-        "id": "704c2098-a4b7-4029-998d-4f68e303e360",
-        "date": "2026-12-18",
-        "name": "İS DARDANEL TON SARL KU %",
-        "price": 5149.99,
-        "updatedAt": 1797630326655,
-        "quantity": 1,
-        "unit": "adet",
-        "unit_price": 5149.99,
-        "total_price": 5149.99,
-        "product_name_original": "is DARDANEL TON SARL KU %",
-        "product_name_normalized": "İS DARDANEL TON SARL KU %",
-        "currency": "TRY",
-        "store_name": "4 BEİ YU a I",
-        "purchase_date": "2026-12-18",
-        "confidence": 0.84
-      },
-      {
         "id": "1e9408b1-bfda-40ab-8a13-4790d5a70198",
         "date": "2026-12-18",
         "name": "FL TCREA ARBOR PEARL %0 *1.400,00 ;",
@@ -2767,6 +2750,6 @@
         "confidence": 0.93
       }
     ],
-    "updatedAt": 1797630333675
+    "updatedAt": 1797630336018
   }
 }
