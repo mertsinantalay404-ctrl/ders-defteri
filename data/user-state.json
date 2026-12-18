@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797630327561,
+  "updatedAt": 1797630334580,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2716,57 +2716,6 @@
     "id": "finance",
     "entries": [
       {
-        "id": "c26d2858-b61e-421c-83b8-63d750563ab3",
-        "date": "2026-12-18",
-        "name": "FİLİZ KELEBEK MAKARN #0",
-        "price": 59.99,
-        "updatedAt": 1797629552785,
-        "quantity": 1,
-        "unit": "adet",
-        "unit_price": 59.99,
-        "total_price": 59.99,
-        "product_name_original": "FİLİZ KELEBEK MAKARN #0",
-        "product_name_normalized": "FİLİZ KELEBEK MAKARN #0",
-        "currency": "TRY",
-        "store_name": "4 BEİ YU a I",
-        "purchase_date": "2026-12-18",
-        "confidence": 0.84
-      },
-      {
-        "id": "748c8c8d-25a1-4eda-8112-87ee5353f79f",
-        "date": "2026-12-18",
-        "name": "İS DARDANEL TON SARL KU %",
-        "price": 149.99,
-        "updatedAt": 1797629552785,
-        "quantity": 1,
-        "unit": "adet",
-        "unit_price": 149.99,
-        "total_price": 149.99,
-        "product_name_original": "is DARDANEL TON SARL KU %",
-        "product_name_normalized": "İS DARDANEL TON SARL KU %",
-        "currency": "TRY",
-        "store_name": "4 BEİ YU a I",
-        "purchase_date": "2026-12-18",
-        "confidence": 0.84
-      },
-      {
-        "id": "d04ae9c7-e9fe-4288-878b-4207f8263f25",
-        "date": "2026-12-18",
-        "name": "FL TCREA ARBOR PEARL %0 *1.400,00 ;",
-        "price": 1400,
-        "updatedAt": 1797629552785,
-        "quantity": 10,
-        "unit": "adet",
-        "unit_price": 140,
-        "total_price": 1400,
-        "product_name_original": "fl TCREA ARBOR PEARL %0 *1.400,00 ;",
-        "product_name_normalized": "FL TCREA ARBOR PEARL %0 *1.400,00 ;",
-        "currency": "TRY",
-        "store_name": "4 BEİ YU a I",
-        "purchase_date": "2026-12-18",
-        "confidence": 0.93
-      },
-      {
         "id": "199da013-9903-48f4-b5a0-2b9b20be45f2",
         "date": "2026-12-18",
         "name": "FİLİZ KELEBEK MAKARN #0",
@@ -2818,6 +2767,6 @@
         "confidence": 0.93
       }
     ],
-    "updatedAt": 1797630326655
+    "updatedAt": 1797630333675
   }
 }
