@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797559319420,
+  "updatedAt": 1797559328108,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -1506,17 +1506,17 @@
     }
   },
   "courseNotes": {
-    "Matematik": {
-      "text": "slayt 6 ",
-      "updatedAt": 1793832267865,
-      "courseName": "Matematik",
-      "courseId": "ef9fb19b-7ade-4adf-a4a6-33834179a846"
-    },
     "Anatomi": {
-      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
-      "updatedAt": 1793283394947,
+      "courseId": "96aa8685-e89b-4127-a304-f831fb111ded",
       "courseName": "Anatomi",
-      "courseId": "ff8c9e76-0dda-4ddd-94d5-3c73288aa4f7"
+      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
+      "updatedAt": 1793283394947
+    },
+    "Matematik": {
+      "courseId": "9f06be6f-669e-42cf-b3cf-847c09e5c4f1",
+      "courseName": "Matematik",
+      "text": "slayt 6 ",
+      "updatedAt": 1793832267865
     }
   },
   "water": {
@@ -2145,12 +2145,20 @@
         "protein": 0,
         "fat": 0
       },
-      "meals": [],
-      "carb": 0,
-      "protein": 0,
-      "fat": 0,
-      "kcal": 0,
-      "updatedAt": 1797559318518
+      "meals": [
+        {
+          "id": "769edf4a-10d3-4848-aea3-1cf700bfb097",
+          "name": "",
+          "carb": 10,
+          "protein": 20,
+          "fat": 5
+        }
+      ],
+      "carb": 10,
+      "protein": 20,
+      "fat": 5,
+      "kcal": 165,
+      "updatedAt": 1797559327206
     }
   },
   "habits": {
@@ -2389,6 +2397,6 @@
         "final": ""
       }
     ],
-    "updatedAt": 1797558851196
+    "updatedAt": 1797338342715
   }
 }
