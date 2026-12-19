@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797632038129,
+  "updatedAt": 1797649704836,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2445,12 +2445,34 @@
         "protein": 0,
         "fat": 0
       },
-      "meals": [],
-      "carb": 0,
-      "protein": 0,
-      "fat": 0,
-      "kcal": 0,
-      "updatedAt": 1797632037224
+      "meals": [
+        {
+          "id": "2164e384-4f80-4af5-a834-e2e09d32aa24",
+          "name": "Breakfast",
+          "carb": 27.6,
+          "protein": 25,
+          "fat": 27.6
+        },
+        {
+          "id": "35f1e0a3-85ae-4d42-ae92-a095ef7d74dc",
+          "name": "Mantı",
+          "carb": 278.6,
+          "protein": 49,
+          "fat": 19
+        },
+        {
+          "id": "ae980f43-adb3-4cbd-8786-e896bd2fab13",
+          "name": "Ton Balıklı Makarna",
+          "carb": 172,
+          "protein": 50,
+          "fat": 33
+        }
+      ],
+      "carb": 478.20000000000005,
+      "protein": 124,
+      "fat": 79.6,
+      "kcal": 3125.2000000000003,
+      "updatedAt": 1797649703928
     }
   },
   "habits": {
