@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797693070748,
+  "updatedAt": 1797693073729,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2452,13 +2452,27 @@
           "carb": 27.6,
           "protein": 25,
           "fat": 27.6
+        },
+        {
+          "id": "20a3e8d6-d04b-4ee1-96ed-89e12a114678",
+          "name": "Ton Balıklı Makarna",
+          "carb": 172,
+          "protein": 50,
+          "fat": 33
+        },
+        {
+          "id": "370b3092-6fc3-481d-838a-9f267d49eade",
+          "name": "Ton Balıklı Makarna",
+          "carb": 172,
+          "protein": 50,
+          "fat": 33
         }
       ],
-      "carb": 27.6,
-      "protein": 25,
-      "fat": 27.6,
-      "kcal": 458.8,
-      "updatedAt": 1797693069842
+      "carb": 371.6,
+      "protein": 125,
+      "fat": 93.6,
+      "kcal": 2828.8,
+      "updatedAt": 1797693072824
     }
   },
   "habits": {
