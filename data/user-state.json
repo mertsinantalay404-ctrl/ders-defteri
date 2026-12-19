@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797693085894,
+  "updatedAt": 1797706786470,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -1777,17 +1777,17 @@
     }
   },
   "courseNotes": {
-    "Anatomi": {
-      "courseId": "96aa8685-e89b-4127-a304-f831fb111ded",
-      "courseName": "Anatomi",
-      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
-      "updatedAt": 1793283394947
-    },
     "Matematik": {
-      "courseId": "9f06be6f-669e-42cf-b3cf-847c09e5c4f1",
-      "courseName": "Matematik",
       "text": "slayt 6 ",
-      "updatedAt": 1793832267865
+      "updatedAt": 1793832267865,
+      "courseName": "Matematik",
+      "courseId": "ef9fb19b-7ade-4adf-a4a6-33834179a846"
+    },
+    "Anatomi": {
+      "text": "Anatomi slayt 1 bitti slayt 2 sayfa6 \n3/11\n4/4",
+      "updatedAt": 1793283394947,
+      "courseName": "Anatomi",
+      "courseId": "ff8c9e76-0dda-4ddd-94d5-3c73288aa4f7"
     }
   },
   "water": {
@@ -2459,20 +2459,13 @@
           "carb": 172,
           "protein": 50,
           "fat": 33
-        },
-        {
-          "id": "d27a3376-74c0-49e1-85aa-c67daedd2fea",
-          "name": "Ton Balıklı Makarna",
-          "carb": 172,
-          "protein": 50,
-          "fat": 33
         }
       ],
-      "carb": 371.6,
-      "protein": 125,
-      "fat": 93.6,
-      "kcal": 2828.8,
-      "updatedAt": 1797693084989
+      "carb": 199.6,
+      "protein": 75,
+      "fat": 60.6,
+      "kcal": 1643.8000000000002,
+      "updatedAt": 1797706785566
     }
   },
   "habits": {
