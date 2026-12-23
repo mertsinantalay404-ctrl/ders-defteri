@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798051405834,
+  "updatedAt": 1798051497027,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2914,7 +2914,7 @@
         "id": "ae0f551c-c95b-43ff-8bac-56044bf6bdae",
         "name": "Mikrobiyoloji",
         "midterm": "32",
-        "final": ""
+        "final": "65"
       },
       {
         "id": "9ee14757-a79b-451a-a565-23e2b3a9c039",
@@ -2947,7 +2947,7 @@
         "final": ""
       }
     ],
-    "updatedAt": 1797622881766
+    "updatedAt": 1798051496121
   },
   "savedMeals": {
     "id": "saved-meals",
