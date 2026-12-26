@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798303245637,
+  "updatedAt": 1798303248107,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -1988,9 +1988,96 @@
         "extras": []
       },
       "note": "",
-      "session": null,
+      "session": {
+        "status": "done",
+        "startedAt": 1798303246150,
+        "finishedAt": 1798303247490,
+        "restUntil": 0,
+        "exercises": [
+          {
+            "name": "Incline Bench Press",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          },
+          {
+            "name": "Bench Press",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          },
+          {
+            "name": "Pec Deck Fly",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          },
+          {
+            "name": "Dumbbell Shoulder Press",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          },
+          {
+            "name": "Cable Lateral Raise",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          },
+          {
+            "name": "Front Raise",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          },
+          {
+            "name": "Triceps Pushdown",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          },
+          {
+            "name": "Single Arm Pushdown",
+            "sets": [
+              {
+                "reps": "",
+                "weight": "",
+                "done": false
+              }
+            ]
+          }
+        ]
+      },
       "text": "Push Day Chest\n1. Incline Bench Press\n2. Bench Press\n3. Pec Deck Fly\n4. Dumbbell Shoulder Press\n5. Cable Lateral Raise\n6. Front Raise\n7. Triceps Pushdown\n8. Single Arm Pushdown",
-      "updatedAt": 1798303244728
+      "updatedAt": 1798303247490
     }
   },
   "courseNotes": {
