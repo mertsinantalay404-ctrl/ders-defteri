@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798459591404,
+  "updatedAt": 1798459594592,
   "dayNotes": {
     "2026-10-23": {
       "date": "2026-10-23",
@@ -2975,20 +2975,12 @@
         "protein": 0,
         "fat": 0
       },
-      "meals": [
-        {
-          "id": "28b2812f-e609-4648-b751-3dd59bae5481",
-          "name": "Breakfast",
-          "carb": 27.6,
-          "protein": 25,
-          "fat": 27.6
-        }
-      ],
-      "carb": 27.6,
-      "protein": 25,
-      "fat": 27.6,
-      "kcal": 458.8,
-      "updatedAt": 1798459590499
+      "meals": [],
+      "carb": 0,
+      "protein": 0,
+      "fat": 0,
+      "kcal": 0,
+      "updatedAt": 1798459593689
     }
   },
   "habits": {
